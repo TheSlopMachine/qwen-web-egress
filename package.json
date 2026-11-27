@@ -1,0 +1,14 @@
+{
+  "name": "qwen-web-egress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runs chat.qwen.ai API calls as fetch inside a headless Chromium page",
+  "license": "MIT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "playwright-core": "1.52.0"
+  }
+}
